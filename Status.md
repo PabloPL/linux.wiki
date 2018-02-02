@@ -12,12 +12,14 @@ Supported:
 - fimd
 - watchdog
 
-TODO:
+WIP:
 - max8998-charger (there is a driver but it don't support reading data from devicetree.
 Currently it's falling with "No platform init data supplied" error)
+- si470x radio
+
+TODO:
 - audio
 - fsa9480
-- si470x radio
 - wifi/bt (maybe use bcmfmac driver?)
 - touchscreen (atmel_mxt_ts driver?)
 - touch keys (no driver found)
