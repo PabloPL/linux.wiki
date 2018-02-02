@@ -1,7 +1,7 @@
 Samsung Aries (i9000).
 
 Supported:
-- max8998 pmic
+- max8998 pmic + rtc
 - max17040 fuel gague
 - onenand
 - hw keys (power/vol up/vol down/home)
