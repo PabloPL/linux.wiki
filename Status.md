@@ -26,3 +26,4 @@ TODO:
 - display
 - fimc + both cameras
 - internal card/memory
+- sensors
