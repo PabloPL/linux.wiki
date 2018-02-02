@@ -13,7 +13,8 @@ Supported:
 - watchdog
 
 TODO:
-- max8998-charger
+- max8998-charger (there is a driver but it don't support reading data from devicetree.
+Currently it's falling with "No platform init data supplied" error)
 - audio
 - fsa9480
 - si470x radio
