@@ -13,6 +13,8 @@ Supported:
 - watchdog
 
 TODO:
+- audio
+- fsa9480
 - si470x radio
 - wifi/bt (maybe use bcmfmac driver?)
 - touchscreen (atmel_mxt_ts driver?)
