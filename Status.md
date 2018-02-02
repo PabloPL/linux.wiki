@@ -13,6 +13,7 @@ Supported:
 - watchdog
 
 TODO:
+- max8998-charger
 - audio
 - fsa9480
 - si470x radio
