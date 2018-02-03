@@ -13,6 +13,7 @@ Supported:
 - watchdog
 
 TODO:
+- cpufreq
 - si470x radio
 - audio
 - fsa9480
