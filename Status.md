@@ -1,7 +1,7 @@
 Samsung Aries (i9000).
 
 Supported:
-- max8998 pmic + rtc
+- max8998 pmic + rtc + charger
 - max17040 fuel gague
 - onenand
 - hw keys (power/vol up/vol down/home)
@@ -12,12 +12,8 @@ Supported:
 - fimd
 - watchdog
 
-WIP:
-- max8998-charger (there is a driver but it don't support reading data from devicetree.
-Currently it's falling with "No platform init data supplied" error)
-- si470x radio
-
 TODO:
+- si470x radio
 - audio
 - fsa9480
 - wifi/bt (maybe use bcmfmac driver?)
