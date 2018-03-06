@@ -10,9 +10,9 @@ Supported:
 - s5p-g2d
 - s5p-jpeg (added support for soc)
 - watchdog
-- wifi (using brcmfmac)
 
 TODO:
+- wifi (using brcmfmac), failing after loading firmware
 - fimd
 - cpufreq
 - si470x radio
