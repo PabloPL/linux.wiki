@@ -9,15 +9,16 @@ Supported:
 - uart 2 (serial console over micro usb cable)
 - s5p-g2d
 - s5p-jpeg (added support for soc)
-- fimd
 - watchdog
+- wifi (using brcmfmac)
 
 TODO:
+- fimd
 - cpufreq
 - si470x radio
 - audio
 - fsa9480
-- wifi/bt (maybe use bcmfmac driver?)
+- bt
 - touchscreen (atmel_mxt_ts driver?)
 - touch keys (no driver found)
 - display
