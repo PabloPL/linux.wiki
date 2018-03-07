@@ -14,6 +14,7 @@ Supported:
 - internal card/memory
 
 TODO:
+- usb
 - fimd
 - cpufreq
 - si470x radio
