@@ -1,6 +1,7 @@
 Samsung Aries (i9000).
 
 Supported:
+- wifi (using brcmfmac)
 - max8998 pmic + rtc + charger
 - max17040 fuel gague
 - onenand
@@ -12,7 +13,6 @@ Supported:
 - watchdog
 
 TODO:
-- wifi (using brcmfmac), failing after loading firmware
 - fimd
 - cpufreq
 - si470x radio
