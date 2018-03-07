@@ -11,6 +11,7 @@ Supported:
 - s5p-g2d
 - s5p-jpeg (added support for soc)
 - watchdog
+- internal card/memory
 
 TODO:
 - fimd
@@ -23,5 +24,4 @@ TODO:
 - touch keys (no driver found)
 - display
 - fimc + both cameras
-- internal card/memory
 - sensors
