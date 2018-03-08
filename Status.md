@@ -8,8 +8,6 @@ Supported:
 - hw keys (power/vol up/vol down/home)
 - sdcard
 - uart 2 (serial console over micro usb cable)
-- s5p-g2d
-- s5p-jpeg (added support for soc)
 - watchdog
 - internal card/memory
 
@@ -26,3 +24,5 @@ TODO:
 - display
 - fimc + both cameras
 - sensors
+- g2d
+- jpeg
