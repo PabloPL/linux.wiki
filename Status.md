@@ -10,10 +10,10 @@ Supported:
 - uart 2 (serial console over micro usb cable)
 - watchdog
 - internal card/memory
+- fimd (able to display to panel, which is setup by bootloader).
 
 TODO:
 - usb
-- fimd
 - cpufreq
 - si470x radio
 - audio
