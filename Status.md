@@ -11,6 +11,7 @@ Supported:
 - watchdog
 - internal card/memory
 - fimd (able to display to panel, which is setup by bootloader).
+- touchkeys backlight leds
 
 TODO:
 - usb
