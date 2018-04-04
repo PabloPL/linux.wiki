@@ -11,10 +11,10 @@ Supported:
 - watchdog
 - internal card/memory
 - fimd (able to display to panel, which is setup by bootloader).
+- cpufreq
 
 TODO:
 - usb
-- cpufreq
 - si470x radio
 - audio
 - fsa9480
