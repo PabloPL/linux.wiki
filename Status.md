@@ -13,13 +13,13 @@ Supported:
 - fimd (able to display to panel, which is setup by bootloader).
 - cpufreq
 - si470x radio (for now tested only with scanning since audio is not yet supported)
+- touchscreen (atmel_mxt_ts)
 
 TODO:
 - usb
 - audio
 - fsa9480
 - bt
-- touchscreen (atmel_mxt_ts driver?)
 - touch keys (no driver found)
 - display
 - fimc + both cameras
