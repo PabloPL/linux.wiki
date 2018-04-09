@@ -16,6 +16,7 @@ Supported:
 - touchscreen (atmel_mxt_ts)
 
 TODO:
+- gps
 - usb
 - audio (WM8994)
 - fsa9480
