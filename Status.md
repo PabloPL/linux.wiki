@@ -17,7 +17,7 @@ Supported:
 
 TODO:
 - usb
-- audio
+- audio (WM8994)
 - fsa9480
 - bt
 - touch keys (no driver found)
