@@ -25,5 +25,6 @@ TODO:
 - display
 - fimc + both cameras
 - sensors
+- accelerometer (SMB380/BMA150)
 - g2d
 - jpeg
