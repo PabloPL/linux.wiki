@@ -14,10 +14,10 @@ Supported:
 - cpufreq
 - si470x radio (for now tested only with scanning since audio is not yet supported)
 - touchscreen (atmel_mxt_ts)
+- usb (peripherial mode)
 
 TODO:
 - gps
-- usb
 - audio (WM8994)
 - fsa9480
 - bt
