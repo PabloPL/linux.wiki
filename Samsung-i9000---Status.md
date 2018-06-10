@@ -20,7 +20,7 @@ TODO:
 - gps
 - audio (WM8994)
 - fsa9480
-- bt
+- bt (3000000 is uart speed on Nexus S)
 - touch keys (no driver found)
 - display
 - fimc + both cameras
