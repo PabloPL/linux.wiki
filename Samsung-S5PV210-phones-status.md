@@ -10,18 +10,25 @@
 * [x] touchscreen (atmel_mxt_ts)
 * [x] usb (peripherial mode)
 
-* [ ] gps
 * [ ] audio (WM8994)
 * [ ] fsa9480
 * [ ] bt (3000000 is uart speed on Nexus S)
 * [ ] touch keys (WIP)
 * [ ] panel driver (WIP)
 * [ ] fimc + both cameras
-* [ ] sensors
+* [ ] light/proximity sensor (gp2a)
+* [ ] magnetic sensor (yas529)
 * [ ] accelerometer (SMB380/BMA150)
 * [ ] g2d
 * [ ] jpeg
+* [ ] vibrator (pwm 1)
 
-## Samsung Galaxy S
+## Samsung Galaxy S (i9000)
 * [x] internal card/memory
 * [x] si470x radio (for now tested only with scanning since audio is not yet supported)
+* [ ] gps (BCM4751)
+* [ ] modem (xmm6160)
+
+## Samsung Galaxy S Fascinate 4G (SGH-T959P)
+* [ ] gps (STE CG2900)
+* [ ] modem (STE M5730)
