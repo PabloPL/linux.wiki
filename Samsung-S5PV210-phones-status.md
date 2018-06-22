@@ -1,4 +1,4 @@
-## Common for all Aires based phones.
+## Common for all Aries based phones.
 * [x] wifi (using brcmfmac)
 * [x] max8998 pmic + rtc + charger
 * [x] max17040 fuel gague
@@ -13,7 +13,7 @@
 * [ ] audio (WM8994)
 * [ ] fsa9480
 * [ ] bt (3000000 is uart speed on Nexus S)
-* [ ] touch keys (WIP)
+* [x] touch keys (cypress)
 * [ ] panel driver (WIP)
 * [ ] fimc + both cameras
 * [ ] light/proximity sensor (gp2a)
@@ -21,7 +21,7 @@
 * [ ] accelerometer (SMB380/BMA150)
 * [ ] g2d
 * [ ] jpeg
-* [ ] vibrator (pwm 1)
+* [x] vibrator (pwm 1)
 
 ## Samsung Galaxy S (i9000)
 * [x] internal card/memory
