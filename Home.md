@@ -22,7 +22,7 @@
 * [ ] magnetic sensor (yas529)
 * [ ] accelerometer (SMB380/BMA150)
 * [ ] g2d
-* [ ] jpeg
+* [x] jpeg
 * [x] vibrator (pwm 1)
 
 ***
