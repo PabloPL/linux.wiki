@@ -13,14 +13,14 @@
 * [x] usb (peripherial mode)
 
 * [ ] audio (WM8994)
-* [ ] fsa9480
-* [ ] bt (3000000 is uart speed on Nexus S)
+* [x] fsa9480
+* [x] bt (3000000 is uart speed on Nexus S)
 * [x] touch keys (cypress)
 * [ ] panel driver (WIP)
 * [ ] fimc + both cameras
-* [ ] light/proximity sensor (gp2a)
+* [x] light/proximity sensor (gp2a)
 * [ ] magnetic sensor (yas529)
-* [ ] accelerometer (SMB380/BMA150)
+* [x] accelerometer (SMB380/BMA150)
 * [ ] g2d
 * [x] jpeg
 * [x] vibrator (pwm 1)
