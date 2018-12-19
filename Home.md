@@ -18,6 +18,7 @@
 * [x] touch keys (cypress)
 * [ ] panel driver (WIP)
 * [ ] fimc + both cameras
+* [x] exynos rotator
 * [x] light/proximity sensor (gp2a)
 * [ ] magnetic sensor (yas529)
 * [x] accelerometer (SMB380/BMA150)
