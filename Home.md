@@ -11,19 +11,19 @@
 * [x] fimd (able to display to panel, which is setup by bootloader).
 * [x] touchscreen (atmel_mxt_ts)
 * [x] usb (peripherial mode)
-
 * [ ] audio (WM8994)
 * [x] fsa9480
 * [x] bt (3000000 is uart speed on Nexus S)
 * [x] touch keys (cypress)
-* [ ] panel driver (WIP)
-* [ ] fimc + both cameras
-* [x] exynos rotator
+* [x] panel driver (WIP)
 * [x] light/proximity sensor (gp2a)
 * [ ] magnetic sensor (yas529)
 * [x] accelerometer (SMB380/BMA150)
 * [ ] g2d
 * [x] jpeg
+* [x] mfc
+* [ ] fimc + both cameras
+* [x] exynos rotator
 * [x] vibrator (pwm 1)
 
 ***
