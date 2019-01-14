@@ -1,6 +1,7 @@
 ## Samsung S5PV210 phones status
 
 ### Common for all Aries based phones.
+* [x] cpufreq (using driver in current state)
 * [x] wifi (using brcmfmac)
 * [x] max8998 pmic + rtc + charger
 * [x] max17040 fuel gague
