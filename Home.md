@@ -16,7 +16,7 @@
 * [x] fsa9480
 * [x] bt (3000000 is uart speed on Nexus S)
 * [x] touch keys (cypress)
-* [x] panel driver (WIP)
+* [x] s6e63m0 panel driver
 * [x] light/proximity sensor (gp2a)
 * [ ] magnetic sensor (yas529)
 * [x] accelerometer (SMB380/BMA150)
