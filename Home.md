@@ -5,11 +5,11 @@
 * [x] wifi (using brcmfmac)
 * [x] max8998 pmic + rtc + charger
 * [x] max17040 fuel gague
-* [x] onenand
+* [x] onenand (patches not yet merged)
 * [x] hw keys (power/vol up/vol down/home)
 * [x] sdcard
 * [x] uart 2 (serial console over micro usb cable)
-* [x] fimd (able to display to panel, which is setup by bootloader).
+* [x] fimd
 * [x] touchscreen (atmel_mxt_ts)
 * [x] usb (peripherial mode)
 * [ ] audio (WM8994)
