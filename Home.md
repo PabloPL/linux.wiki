@@ -12,7 +12,7 @@
 * [x] fimd
 * [x] touchscreen (atmel_mxt_ts)
 * [x] usb (peripherial mode)
-* [ ] audio (WM8994)
+* [ ] audio (WM8994) - WIP, some rough edges
 * [x] fsa9480
 * [x] bt (3000000 is uart speed on Nexus S)
 * [x] touch keys (cypress)
@@ -23,9 +23,10 @@
 * [ ] g2d
 * [x] jpeg
 * [x] mfc
-* [ ] fimc + both cameras
+* [ ] fimc + both cameras - Front camera works
 * [x] exynos rotator
 * [x] vibrator (pwm 1)
+* [ ] FIMC as part of IPP graphics system
 
 ***
 
