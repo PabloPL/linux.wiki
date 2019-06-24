@@ -2,7 +2,7 @@
 * [x] pinctrl (for-upstream/exynos7580)
 * [ ] clocks (WIP)
 * [ ] uart
-* [ ] watchdog
+* [ ] watchdog (probably samsung,exynos7-wdt could be used, not sure only about rst_stat_bit)
 * [ ] mmc
 * [ ] power domain
 
