@@ -1,9 +1,10 @@
-### Common
-* [x] pinctrl (for-upstream/exynos7580, not tested)
+### Common (NOT TESTED YET)
+* [x] pinctrl (for-upstream/exynos7580)
 * [ ] clocks (WIP)
 * [x] uart (using exynos5433-uart)
 * [x] watchdog (using s3c2410-wdt)
 * [ ] mmc
+* [*] power domain (using exynos5433-pd)
 
 ***
 
