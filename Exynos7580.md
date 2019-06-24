@@ -4,7 +4,7 @@
 * [x] uart (using exynos5433-uart)
 * [x] watchdog (using s3c2410-wdt)
 * [ ] mmc
-* [*] power domain (using exynos5433-pd)
+* [x] power domain (using exynos5433-pd)
 
 ***
 
