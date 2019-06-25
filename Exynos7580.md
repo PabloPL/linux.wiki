@@ -1,13 +1,13 @@
-### Common (NOT TESTED YET)
-## Initial version (boot into ramdisk)
+## Common (NOT TESTED YET)
+### Initial version (boot into ramdisk)
 * [x] pinctrl (for-upstream/exynos7580)
 * [ ] clocks (WIP)
 * [ ] uart
 
-## V2
+### V2
 * [ ] mmc
 * [ ] watchdog (probably "samsung,exynos7-wdt" could be used, not sure only about rst_stat_bit. Not used in vendor kernel)
 
 ***
 
-### Samsung Galaxy A3 2016
+## Samsung Galaxy A3 2016
