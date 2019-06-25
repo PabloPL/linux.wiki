@@ -1,10 +1,12 @@
 ### Common (NOT TESTED YET)
+## Initial version (boot into ramdisk)
 * [x] pinctrl (for-upstream/exynos7580)
 * [ ] clocks (WIP)
 * [ ] uart
-* [ ] watchdog (probably "samsung,exynos7-wdt" could be used, not sure only about rst_stat_bit)
+
+## V2
 * [ ] mmc
-* [ ] power domain
+* [ ] watchdog (probably "samsung,exynos7-wdt" could be used, not sure only about rst_stat_bit. Not used in vendor kernel)
 
 ***
 
