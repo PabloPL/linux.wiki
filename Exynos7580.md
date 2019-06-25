@@ -1,6 +1,6 @@
 ## Common (NOT TESTED YET)
 ### Initial version (boot into ramdisk)
-* [x] pinctrl (for-upstream/exynos7580)
+* [x] pinctrl (for-upstream/exynos7580, todo wakeup-interrupt-controller)
 * [ ] clocks (without Exynos APM) (WIP)
 * [x] uart ("samsung,exynos5433-uart" can be reused)
 
