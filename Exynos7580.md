@@ -2,7 +2,7 @@
 ### Initial version (boot into ramdisk)
 * [x] pinctrl (for-upstream/exynos7580)
 * [ ] clocks (WIP)
-* [ ] uart
+* [x] uart ("samsung,exynos5433-uart" can be reused)
 
 ### V2
 * [ ] mmc
