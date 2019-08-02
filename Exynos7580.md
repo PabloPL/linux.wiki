@@ -11,3 +11,6 @@
 ***
 
 ## Samsung Galaxy A3 2016
+
+## Creating boot.img
+Use tools from https://github.com/kumajaya/mkdtbhbootimg to unpack/repack boot.img
