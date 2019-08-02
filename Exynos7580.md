@@ -4,8 +4,8 @@
 * [ ] clocks (without Exynos APM) (WIP)
 * [x] uart ("samsung,exynos5433-uart" can be reused)
 
-### V2
-* [ ] mmc
+### Later
+* [ ] mmc (reuse dw_mmc-exynos driver, need to add compatible for mshc and mshc-smu)
 * [ ] watchdog (probably "samsung,exynos7-wdt" could be used, not sure only about rst_stat_bit. Not used in vendor kernel)
 
 ***
