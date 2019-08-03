@@ -9,7 +9,15 @@
 
 ## Samsung Galaxy A3 2016
 
-## Creating boot.img
+### Creating dt.img
+```
+mkdtbimg \
+        --dt_dir arch/arm64/boot/dts/ \
+        -s 2048 \
+        -o dt.img
+```
+
+### Creating boot.img
 ```
 mkbootimg \
         --base 0x10000000 \
