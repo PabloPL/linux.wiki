@@ -30,3 +30,11 @@ mkbootimg \
         --tags_offset 0x00000100 \
         --output a3-boot.img
 ```
+
+### Flashing boot.img under android in place of recovery, so we can always go back to android
+```
+adb push a3-boot.img /sdcard
+adb shell
+su
+dd if=/sdcard/a3-boot.img of=/dev/block/platform/13540000.dwmmc0/by-name/RECOVERY
+```
