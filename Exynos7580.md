@@ -10,4 +10,15 @@
 ## Samsung Galaxy A3 2016
 
 ## Creating boot.img
-Use tools from https://github.com/kumajaya/mkdtbhbootimg to unpack/repack boot.img
+```
+mkbootimg \
+        --base 0x10000000 \
+        --kernel boot.img-zImage \
+        --kernel_offset 0x00008000 \
+        --ramdisk boot.img-ramdisk.gz \
+        --ramdisk_offset 0x01000000 \
+        --pagesize 2048 \
+        --dt boot.img-dt \
+        --tags_offset 0x00000100 \
+        --output a3-boot.img
+```
