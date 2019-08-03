@@ -7,7 +7,7 @@
 | uart | not supported ("samsung,exynos5433-uart" can be reused) | no |
 | mmc | no (reuse dw_mmc-exynos driver, need to add compatible for mshc and mshc-smu) | no |
 
-## Samsung Galaxy A3 2016
+# Samsung Galaxy A3 2016
 
 ### Creating dt.img
 ```
