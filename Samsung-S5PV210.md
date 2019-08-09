@@ -54,3 +54,4 @@ Suspend | Not Upstream | See https://github.com/xc-racer99/linux/tree/for-upstre
 Deep Idle | Not Ported |
 CPU Idle | Not Upstream | Patches submitted and rejected a couple of times, latest attempt at https://github.com/PabloPL/linux/tree/for-upstream/cpuidle
 Power Domains | WIP | Proof of concept at https://github.com/xc-racer99/linux/tree/powerdomain but Audio domain is disabled.  Need to involve the clocks here as they should be enabled when starting up a domain.
+Charging/Battery Monitoring | WIP | Need to investigate using charger-manager
