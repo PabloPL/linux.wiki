@@ -29,7 +29,7 @@ JPEG Decoder | Yes | Yes | v4.20 |
 Rotator | Yes | Yes | v5.0 |
 MFC | Yes | Yes | Yes |
 FIMC (DRM support) | Yes | Partial | No | See https://github.com/PabloPL/linux/tree/for-upstream/drm-fimc
-S5KA3DFX Front Camera | Yes | No | No | See https://github.com/xc-racer99/linux/tree/s5ka3dfx-wip - needs some cleanup before going upstream, plus there's no documentation
+S5KA3DFX Front Camera | Yes | No | No | See https://github.com/PabloPL/linux/tree/for-upstream/fimc - there's no documentation of the device itself so many magic values are used
 NEC CE147 Rear Camera | No | No | No |
 PowerVR SGX540 | WIP | No | No | See https://github.com/PabloPL/linux/issues/18
 
