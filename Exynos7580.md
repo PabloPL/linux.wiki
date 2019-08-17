@@ -3,9 +3,9 @@
 | exynos7580.dtsi | done | no |
 | exynos7580-a3xeltexx.dts | done | no |
 | pinctrl | done (driver created) | no |
-| clocks | WIP | no |
-| uart | not supported ("samsung,exynos5433-uart" can be reused) | no |
-| mmc | no (reuse dw_mmc-exynos driver, need to add compatible for mshc and mshc-smu) | no |
+| clocks | done (driver created) | no |
+| uart | done, using "samsung,exynos5433-uart" | no |
+| mmc | no (check dw_mmc-exynos driver) | no |
 
 # Samsung Galaxy A3 2016
 
