@@ -8,6 +8,7 @@
 | mmc | no (check dw_mmc-exynos driver) | no |
 
 # Samsung Galaxy A3 2016
+Status: boots with ramdisk (no mmc/sdcard yet)
 
 ### Creating dt.img
 ```
