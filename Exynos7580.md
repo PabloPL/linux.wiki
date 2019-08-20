@@ -8,6 +8,9 @@
 | mmc | no (check dw_mmc-exynos driver) | no |
 
 # Samsung Galaxy A3 2016
+[CLK config](https://github.com/PabloPL/linux/wiki/A3-2016-clocks-dump)
+[GPIO config](https://github.com/PabloPL/linux/wiki/A3-2016-gpios)
+
 Status: boots with ramdisk (no mmc/sdcard yet)
 
 ### Creating dt.img
