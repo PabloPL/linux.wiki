@@ -20,7 +20,7 @@ WM8994 Audio | WIP | No | No | Core driver upstream, machine driver is WIP at ht
 FSA9480 USB Mux | Yes | Yes | No | Driver upstream as of v5.3, DTS patches at https://github.com/PabloPL/linux/tree/for-upstream/aries-patches-v3
 BCM4329 (Bluetooth) | Yes | Yes | v5.0 | Max UART speed set to 115200 while it is capable of 3000000
 Cypress Touchkey | Yes | Yes | No | Driver upstream as of v5.3, DTS patches at https://github.com/PabloPL/linux/tree/for-upstream/aries-patches-v3
-GP2A Light/Proximity Sensor | Partial | Partial | No | Input driver for proximity part only upstream without DT support.  Patches adding light sensor support rejected as it belongs in IIO.  Needs to be re-written as an IIO driver.
+GP2A Light/Proximity Sensor | Yes | Partial | No | Input driver for proximity part only upstream without DT support.  Re-written IIO driver and DTS patches at https://github.com/PabloPL/linux/tree/for-upstream/gp2a-iio
 YAS529 Magnetic Sensor | No | No | No |
 BMA023 Accelerometer | Yes | Partial | No | There is an input driver upstream, also an IIO driver for BMA180.  Patches adding BMA023 support to IIO driver at https://github.com/PabloPL/linux/tree/for-upstream/bma150-iio - Note that BMA023 doesn't expose temperature while BMA150 does.
 PWM Vibrator | Yes | Yes | v5.0 | Attached to PWM1
