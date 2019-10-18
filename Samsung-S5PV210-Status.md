@@ -5,7 +5,7 @@ cpufreq | Yes | Yes | v5.0 | Could investigate moving some parts to Exynos devfr
 BCM4329 (WiFi) | Yes | Yes | v4.18 | Needs some patches from https://github.com/xc-racer99/linux/tree/for-upstream/pm-fixes to work after suspend
 MAX8998 PMIC | Yes | Yes | v4.18 | 
 MAX8998 RTC | Yes | Yes | v4.18 (Partial) | Needs fixes from https://github.com/PabloPL/linux/tree/for-upstream/max8998-interrupt-fixes
-MAX8998 Charger | Yes | Partial (No DT) | No | See https://github.com/PabloPL/linux/tree/for-upstream/max8998-charger
+MAX8998 Charger | Yes | Partial (No DT) | No | See https://github.com/PabloPL/linux/tree/for-upstream/max8998-charger and https://github.com/PabloPL/linux/tree/for-upstream/charger-manager
 MAX17040 Fuel Gauge | Yes | Yes | v4.18 | No interrupt support yet (driver patches not upstream), nor is RCOMP value set (is done in u-boot)
 OneNAND | Yes | Partial (No DT) | No | Gone through review once, current patches at https://github.com/PabloPL/linux/tree/for-upstream/onenand
 Hardware Keys | Yes | Yes | v4.18 | 
@@ -54,4 +54,4 @@ Suspend | Not Upstream | See https://github.com/xc-racer99/linux/tree/for-upstre
 Deep Idle | Not Ported |
 CPU Idle | Not Upstream | Patches submitted and rejected a couple of times, latest attempt at https://github.com/PabloPL/linux/tree/for-upstream/cpuidle
 Power Domains | WIP | Proof of concept at https://github.com/xc-racer99/linux/tree/powerdomain but Audio domain is disabled.  Need to involve the clocks here as they should be enabled when starting up a domain.
-Charging/Battery Monitoring | WIP | Need to investigate using charger-manager
+Charging/Battery Monitoring | WIP | Charger manager support at https://github.com/PabloPL/linux/tree/for-upstream/charger-manager along with fixes for max8998 charger
