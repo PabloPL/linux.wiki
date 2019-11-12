@@ -21,7 +21,7 @@ FSA9480 USB Mux | Yes | Yes | No | Driver upstream as of v5.3, DTS patches at ht
 BCM4329 (Bluetooth) | Yes | Yes | v5.0 | Max UART speed set to 115200 while it is capable of 3000000
 Cypress Touchkey | Yes | Yes | No | Driver upstream as of v5.3, DTS patches at https://github.com/PabloPL/linux/tree/for-upstream/aries-patches-v3
 GP2A Light/Proximity Sensor | Yes | Partial | No | Input driver for proximity part only upstream without DT support.  Re-written IIO driver and DTS patches at https://github.com/PabloPL/linux/tree/for-upstream/gp2a-iio
-YAS529 Magnetic Sensor | No | No | No |
+YAS529 Magnetic Sensor | Yes | No | No | See https://github.com/xc-racer99/linux/tree/ce147-v2
 BMA023 Accelerometer | Yes | Partial | No | There is an input driver upstream, also an IIO driver for BMA180.  Patches adding BMA023 support to IIO driver at https://github.com/PabloPL/linux/tree/for-upstream/bma150-iio - Note that BMA023 doesn't expose temperature while BMA150 does.
 PWM Vibrator | Yes | Yes | v5.0 | Attached to PWM1
 G2D | No | Partial | Yes | Media variant is supported, DRM variant only supports newer revision which uses DMA
@@ -30,7 +30,7 @@ Rotator | Yes | Yes | v5.0 |
 MFC | Yes | Yes | Yes |
 FIMC (DRM support) | Yes | Partial | No | See https://github.com/PabloPL/linux/tree/for-upstream/drm-fimc
 S5KA3DFX Front Camera | Yes | No | No | See https://github.com/PabloPL/linux/tree/for-upstream/fimc - there's no documentation of the device itself so many magic values are used
-NEC CE147 Rear Camera | No | No | No |
+NEC CE147 Rear Camera | WIP | No | No | See https://github.com/xc-racer99/linux/tree/ce147-v2
 PowerVR SGX540 | WIP | No | No | See https://github.com/PabloPL/linux/issues/18
 
 ### Samsung Galaxy S (i9000)
