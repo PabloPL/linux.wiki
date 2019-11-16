@@ -14,7 +14,7 @@ UART2 | Yes | Yes | v4.18 | Serial Console
 FIMD | Yes | Yes | v4.18 |
 S6E63M0 AMOLED | Yes | Yes | No | Driver upstream as of v5.3, DTS patches at https://github.com/PabloPL/linux/tree/for-upstream/aries-patches-v3
 Atmel maxTouch | Yes | Yes | v4.18 |
-USB (Peripheral) | Yes | Yes | v4.18 |
+USB (Peripheral) | Yes | Yes | v4.18 | Errors in v4.19+, see https://github.com/PabloPL/linux/issues/39 for patch
 USB (OTG) | Yes | Yes | v4.18 | Untested, should work, needs external power
 WM8994 Audio | WIP | No | No | Core driver upstream, machine driver is WIP at https://github.com/xc-racer99/linux/tree/v5.3-rc1-audio
 FSA9480 USB Mux | Yes | Yes | No | Driver upstream as of v5.3, DTS patches at https://github.com/PabloPL/linux/tree/for-upstream/aries-patches-v3
