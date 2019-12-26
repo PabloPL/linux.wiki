@@ -31,7 +31,7 @@ MFC | Yes | Yes | Yes |
 FIMC (DRM support) | Yes | Partial | No | See https://github.com/PabloPL/linux/tree/for-upstream/drm-fimc
 S5KA3DFX Front Camera | Yes | No | No | See https://github.com/PabloPL/linux/tree/for-upstream/fimc - there's no documentation of the device itself so many magic values are used
 NEC CE147 Rear Camera | WIP | No | No | See https://github.com/xc-racer99/linux/tree/ce147-v2
-PowerVR SGX540 | WIP | No | No | See https://github.com/PabloPL/linux/issues/18
+PowerVR SGX540 | Yes | No | No | See https://github.com/PabloPL/linux/issues/18
 
 ### Samsung Galaxy S (i9000)
 Device/Feature | Driver Ported | Driver Upstream | DTS Upstream | Notes
