@@ -6,8 +6,8 @@ BCM4329 (WiFi) | Yes | Yes | v4.18 | Patches for suspend in v5.8
 MAX8998 PMIC | Yes | Yes | v4.18 | 
 MAX8998 RTC | Yes | Yes | v4.18 (Partial) | Interrupt fixes in v5.8, no wakeup support
 MAX8998 Charger | Yes | Partial (No DT) | No | See https://github.com/PabloPL/linux/tree/for-upstream/max8998-charger and https://github.com/PabloPL/linux/tree/for-upstream/charger-manager
-MAX17040 Fuel Gauge | Yes | Yes | v4.18 | No interrupt support yet (T959P only), nor is RCOMP value set (is done in u-boot, but chip is then reset by kernel driver)
-OneNAND | Yes | Partial (No DT) | No | Gone through review once, current patches at https://github.com/PabloPL/linux/tree/for-upstream/onenand
+MAX17040 Fuel Gauge | Yes | Yes | v4.18 | RCOMP value is not set set (is done in u-boot, but chip is then reset by kernel driver)
+OneNAND | Yes | Partial (No DT) | No | Gone through review multiple times, latest patches at https://github.com/PabloPL/linux/tree/for-upstream/onenand
 Hardware Keys | Yes | Yes | v4.18 | 
 SD Card | Yes | Yes | v4.18 |
 UART2 | Yes | Yes | v4.18 | Serial Console
@@ -16,13 +16,13 @@ S6E63M0 AMOLED | Yes | Yes | v5.8 |
 Atmel maxTouch | Yes | Yes | v4.18 |
 USB (Peripheral) | Yes | Yes | v4.18 | Patch to phy driver in v5.8 so it works
 USB (OTG) | Yes | Yes | v4.18 | Untested, should work, needs external power
-WM8994 Audio | WIP | No | No | Core driver upstream, machine driver is WIP at https://github.com/xc-racer99/linux/tree/v5.3-rc1-audio
+WM8994 Audio | Yes | No | No | Machine driver queued for v5.9
 FSA9480 USB Mux | Yes | Yes | v5.8 | 
-BCM4329 (Bluetooth) | Yes | Yes | v5.0 | Max UART speed set to 115200 while it is capable of 3000000
+BCM4329 (Bluetooth) | Yes | Yes | v5.0 | Corrections in v5.9 for max UART speed
 Cypress Touchkey | Yes | Yes | v5.8 | 
-GP2A Light/Proximity Sensor | Yes | Yes | No | Needs current-sense-shunt subnode to convert voltage ADC to current ADC
+GP2A Light/Proximity Sensor | Yes | Yes | v5.9 |
 YAS529 Magnetic Sensor | Yes | No | No | See https://github.com/xc-racer99/linux/tree/ce147-v2
-BMA023 Accelerometer | Yes | Yes | No | 
+BMA023 Accelerometer | Yes | Yes | v5.9 | 
 PWM Vibrator | Yes | Yes | v5.0 | Attached to PWM1
 G2D | No | Partial | Yes | Media variant is supported, DRM variant only supports newer revision which uses DMA
 JPEG Decoder | Yes | Yes | v4.20 |
