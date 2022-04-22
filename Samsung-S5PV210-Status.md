@@ -16,7 +16,7 @@ S6E63M0 AMOLED | Yes | Yes | v5.8 |
 Atmel maxTouch | Yes | Yes | v4.18 |
 USB (Peripheral) | Yes | Yes | v4.18 | Patch to phy driver in v5.8 so it works
 USB (OTG) | Yes | Yes | v4.18 | Untested, should work, needs external power
-WM8994 Audio | Yes | Yes | Yes | Machine driver in v5.9, fix to WM8994 driver in v5.18 and backported to stable v5.4+
+WM8994 Audio | Yes | Yes | v5.9 | Machine driver in v5.9, fix to WM8994 driver in v5.18 and backported to stable v5.4+
 FSA9480 USB Mux | Yes | Yes | v5.8 | 
 BCM4329 (Bluetooth) | Yes | Yes | v5.0 | Corrections in v5.9 for max UART speed
 Cypress Touchkey | Yes | Yes | v5.8 | 
