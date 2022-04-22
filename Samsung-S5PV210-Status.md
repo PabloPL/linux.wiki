@@ -24,11 +24,11 @@ GP2A Light/Proximity Sensor | Yes | Yes | v5.9 |
 YAS529 Magnetic Sensor | Yes | No | No | See https://github.com/xc-racer99/linux/tree/ce147-v2
 BMA023 Accelerometer | Yes | Yes | v5.9 | 
 PWM Vibrator | Yes | Yes | v5.0 | Attached to PWM1
-G2D | No | Partial | Yes | Media variant is supported, DRM variant only supports newer revision which uses DMA - see also https://github.com/xc-racer99/linux/tree/s5pv210-g2d
+G2D | Yes | Partial | v4.18 | Media variant is supported, DRM variant only supports newer revision which uses DMA - see also https://github.com/xc-racer99/linux/tree/s5pv210-g2d
 JPEG Decoder | Yes | Yes | v4.20 |
 Rotator | Yes | Yes | v5.0 |
-MFC | Yes | Yes | Yes |
-FIMC (DRM support) | Yes | Partial | No | See https://github.com/PabloPL/linux/tree/for-upstream/drm-fimc
+MFC | Yes | Yes | v4.18 |
+FIMC (DRM support) | Yes | Partial | v5.17 | See https://github.com/PabloPL/linux/tree/for-upstream/drm-fimc
 S5KA3DFX Front Camera | Yes | No | No | See https://github.com/PabloPL/linux/tree/for-upstream/fimc - there's no documentation of the device itself so many magic values are used
 NEC CE147 Rear Camera | WIP | No | No | See https://github.com/xc-racer99/linux/tree/ce147-v2
 PowerVR SGX540 | Yes | No | No | See https://github.com/PabloPL/linux/issues/18
@@ -51,8 +51,7 @@ STE M5730 Modem | Yes | No | No | See https://github.com/PabloPL/linux/tree/not-
 ### Power Management
 Feature | Status | Notes
  --- | --- | ---
-Suspend | Yes | Some issues with UART2 console and resume, disable CONFIG_SAMSUNG_CONSOLE for proper use or else
-Deep Idle | Not Ported |
+Suspend | Yes | Some issues with UART2 console and resume, disable CONFIG_SAMSUNG_CONSOLE for proper use or else use u-boot IBL/SPL.
+Deep Idle | Not Ported | No plans to do so as it mostly didn't work on stock either
 CPU Idle | Not Upstream | Patches submitted and rejected a couple of times, latest attempt at https://github.com/PabloPL/linux/tree/for-upstream/cpuidle
-Power Domains | Yes (not upstream) | Can be extracted from https://github.com/xc-racer99/linux/tree/all-devices
-Charging/Battery Monitoring | Yes (not upstream) | Charger manager core driver changes upstream, but max8998 driver needs work and DTS won't be merged to enable charger-manager
+Power Domains | Yes (not upstream) | No plans to upstream, could be disabled in u-boot level if extra savings desired.  Can be extracted from https://github.com/xc-racer99/linux/tree/all-devices
